@@ -2,9 +2,10 @@
 
 A Python procedural terrain generator that uses a genetic algorithm to evolve 128×128 multi-octave heightmaps toward user-defined feature targets (water fraction, slope, elevation variance, and largest landmass share). Includes an interactive PyQt6 + PyVista 3D GUI and a Matplotlib 2D viewer.
 
-![Interactive 3D Terrain Generator GUI](terrainGen.png)
+<img width="1311" height="774" alt="terrainGen" src="https://github.com/user-attachments/assets/2aea1984-1446-4641-9fab-f3e01fea2fc9" />
 
-![2D Heightmap Visualization](2dTerrain.png)
+<img width="638" height="537" alt="2dTerrain" src="https://github.com/user-attachments/assets/cdb8fb57-d92a-45ce-89db-aa9769570e52" />
+
 
 ## Files
 
